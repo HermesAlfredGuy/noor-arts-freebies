@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "books": [
+    {
+      "id": "cute-animals",
+      "asin": "B0HTBQXQYT",
+      "pin": [
+        1000,
+        1500
+      ],
+      "printable": "1 page, US Letter, Amazon URI",
+      "samples": 3,
+      "video": {
+        "size": [
+          1080,
+          1920
+        ],
+        "fps": 24,
+        "duration": 9.083333,
+        "audio": "AAC"
+      }
+    },
+    {
+      "id": "merry-christmas",
+      "asin": "B0HT7XLY14",
+      "pin": [
+        1000,
+        1500
+      ],
+      "printable": "1 page, US Letter, Amazon URI",
+      "samples": 3,
+      "video": {
+        "size": [
+          1080,
+          1920
+        ],
+        "fps": 24,
+        "duration": 9.083333,
+        "audio": "AAC"
+      }
+    },
+    {
+      "id": "squishy-dumplings",
+      "asin": "B0HT7W2N4N",
+      "pin": [
+        1000,
+        1500
+      ],
+      "printable": "1 page, US Letter, Amazon URI",
+      "samples": 3,
+      "video": {
+        "size": [
+          1080,
+          1920
+        ],
+        "fps": 24,
+        "duration": 9.083333,
+        "audio": "AAC"
+      }
+    },
+    {
+      "id": "ramadan-quran-journal",
+      "asin": "B0HT52HPBS",
+      "pin": [
+        1000,
+        1500
+      ],
+      "printable": "1 page, US Letter, Amazon URI",
+      "samples": 3,
+      "video": {
+        "size": [
+          1080,
+          1920
+        ],
+        "fps": 24,
+        "duration": 9.083333,
+        "audio": "AAC"
+      }
+    }
+  ],
+  "html": {
+    "videos": 4,
+    "autoplay": false,
+    "amazon_links": 4,
+    "local_links": "all present"
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "cute-animals",
+    "asin": "B0HTBQXQYT",
+    "status": 200,
+    "url": "https://www.amazon.com/dp/B0HTBQXQYT",
+    "title": "Cute Animals Coloring Book: 45 Big & Easy Pictures for Kids Ages 4-8",
+    "author": "by               \n\t\t   Noor Arts Studio     \n       \t\t\t(Author) \n       \t             Format: Paperback",
+    "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61HoXBX47UL._SL1293_.jpg",
+    "captcha": false,
+    "image_saved": true
+  },
+  {
+    "id": "merry-christmas",
+    "asin": "B0HT7XLY14",
+    "status": 200,
+    "url": "https://www.amazon.com/dp/B0HT7XLY14",
+    "title": "Merry Christmas Coloring Book: 32 Big & Easy Christmas Pictures for Kids Ages 4-8: Santa, Reindeer, Snowmen, Gingerbread and Cozy Winter Animals - Christmas Gift and Stocking Stuffer",
+    "author": "by               \n\t\t   Noor Arts Studio     \n       \t\t\t(Author) \n       \t             Format: Paperback",
+    "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61PeBs4ErcL._SL1293_.jpg",
+    "captcha": false,
+    "image_saved": true
+  },
+  {
+    "id": "squishy-dumplings",
+    "asin": "B0HT7W2N4N",
+    "status": 200,
+    "url": "https://www.amazon.com/dp/B0HT7W2N4N",
+    "title": "Squishy Dumplings Coloring Book: 34 Cute Kawaii Squishy Dumplings for Kids Ages 4-8: Boy and Girl Dumplings, Chefs, Princesses, Astronauts and Rare Sparkly Squishies",
+    "author": "by               \n\t\t   Noor Arts Studio     \n       \t\t\t(Author) \n       \t             Format: Paperback",
+    "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61zxRwI7z2L._SL1293_.jpg",
+    "captcha": false,
+    "image_saved": true
+  },
+  {
+    "id": "ramadan-quran-journal",
+    "asin": "B0HT52HPBS",
+    "status": 200,
+    "url": "https://www.amazon.com/dp/B0HT52HPBS",
+    "title": "Ramadan Quran Journal for Kids: 30-Day Khatmah Plan with Daily Juz Tracker, Exact Surah, Verse & Page for Each Day, Reflections and Certificate – Islamic Gift for Muslim Children & Families",
+    "author": "by               \n\t\t   Noor Arts Studio     \n       \t\t\t(Author) \n       \t             Format: Paperback",
+    "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/616XOp79KUL._SL1293_.jpg",
+    "captcha": false,
+    "image_saved": true
+  }
+]
