@@ -1,0 +1,94 @@
+[
+  {
+    "id": "cute-animals",
+    "title": "Cute Animals Coloring Book",
+    "short": "Cute Animals",
+    "asin": "B0HTBQXQYT",
+    "format": "45 cute animal pictures \u00b7 ages 4\u20138",
+    "interior": "/opt/data/projects/coloring-books/books/01-cute-animals/v10/out/interior.pdf",
+    "cover": "/opt/data/projects/coloring-books/books/01-cute-animals/v10/out/cover-front.png",
+    "sample_pages": [
+      7,
+      21,
+      39
+    ],
+    "printable_page": 7,
+    "wash": "#DCEBE2",
+    "accent": "#1F5C4A",
+    "amazon": "https://www.amazon.com/dp/B0HTBQXQYT",
+    "interior_pages": 98,
+    "interior_sha256": "85dbb72bc56c8fbf71fa9f79060b2a96938f25b15661a2c41410de1811486c6c",
+    "pin": "assets/pins/cute-animals.png",
+    "printable": "assets/printables/cute-animals.pdf",
+    "video": "assets/videos/cute-animals.mp4"
+  },
+  {
+    "id": "merry-christmas",
+    "title": "Merry Christmas Coloring Book",
+    "short": "Merry Christmas",
+    "asin": "B0HT7XLY14",
+    "format": "32 festive pictures \u00b7 ages 4\u20138",
+    "interior": "/opt/data/projects/coloring-books/books/05-christmas/q1/out/interior.pdf",
+    "cover": "/opt/data/projects/coloring-books/books/05-christmas/q1/out/cover-front.png",
+    "sample_pages": [
+      7,
+      25,
+      49
+    ],
+    "printable_page": 7,
+    "wash": "#F8DFD2",
+    "accent": "#E2653F",
+    "amazon": "https://www.amazon.com/dp/B0HT7XLY14",
+    "interior_pages": 72,
+    "interior_sha256": "5e3e14845f65c91b0379ab966972ad1d498cc26b352e9998406f709770bd04a4",
+    "pin": "assets/pins/merry-christmas.png",
+    "printable": "assets/printables/merry-christmas.pdf",
+    "video": "assets/videos/merry-christmas.mp4"
+  },
+  {
+    "id": "squishy-dumplings",
+    "title": "Squishy Dumplings Coloring Book",
+    "short": "Squishy Dumplings",
+    "asin": "B0HT7W2N4N",
+    "format": "34 squishy dumpling pictures \u00b7 ages 4\u20138",
+    "interior": "/opt/data/projects/coloring-books/books/22-dumpling-friends/q3/out-v2/interior.pdf",
+    "cover": "/opt/data/projects/coloring-books/books/22-dumpling-friends/q3/out-v2/cover-front.png",
+    "sample_pages": [
+      7,
+      25,
+      51
+    ],
+    "printable_page": 7,
+    "wash": "#F8DFD2",
+    "accent": "#E2653F",
+    "amazon": "https://www.amazon.com/dp/B0HT7W2N4N",
+    "interior_pages": 76,
+    "interior_sha256": "4f8868cdb17909d02cf027dcd3f5e72662a17599cc2a49bc173051c6b0489c5e",
+    "pin": "assets/pins/squishy-dumplings.png",
+    "printable": "assets/printables/squishy-dumplings.pdf",
+    "video": "assets/videos/squishy-dumplings.mp4"
+  },
+  {
+    "id": "ramadan-quran-journal",
+    "title": "Ramadan Quran Journal for Kids",
+    "short": "Ramadan Quran Journal",
+    "asin": "B0HT52HPBS",
+    "format": "30-day Ramadan tracker \u00b7 ages 6\u201310",
+    "interior": "/opt/data/projects/coloring-books/books/10-khatmah-journal/out/interior.pdf",
+    "cover_pdf": "/opt/data/projects/coloring-books/books/10-khatmah-journal/out/cover.pdf",
+    "sample_pages": [
+      6,
+      8,
+      11
+    ],
+    "printable_page": 11,
+    "wash": "#DCEBE2",
+    "accent": "#20305A",
+    "amazon": "https://www.amazon.com/dp/B0HT52HPBS",
+    "interior_pages": 36,
+    "interior_sha256": "db0f348a8c408144078ec6cb883950b632c15d1dbfe452489aaefb85b2b83831",
+    "pin": "assets/pins/ramadan-quran-journal.png",
+    "printable": "assets/printables/ramadan-quran-journal.pdf",
+    "video": "assets/videos/ramadan-quran-journal.mp4"
+  }
+]

@@ -1,0 +1,44 @@
+=== docs/marketing/social/assets/videos/cute-animals.mp4
+motion: median 8.58 (gate >= 2.5; Oddfellows reference 6.1), longest dead run 0s before the last 3 s (gate <= 2) -> ok
+/opt/data/cache/scratch/qa/20261203-035601-video/video-sheet.png
+--- studio-qa summary ---
+duration: 9.083333
+integratedLUFS: -17.8
+motion: median 8.58, longest dead run 0s -> ok
+errors: 0
+failed requests: 0
+NOTE: software-GL fps in this container is not a prediction of real-device performance.
+outdir: /opt/data/cache/scratch/qa/20261203-035601-video
+=== docs/marketing/social/assets/videos/merry-christmas.mp4
+motion: median 8.67 (gate >= 2.5; Oddfellows reference 6.1), longest dead run 0s before the last 3 s (gate <= 2) -> ok
+/opt/data/cache/scratch/qa/20261203-035606-video/video-sheet.png
+--- studio-qa summary ---
+duration: 9.083333
+integratedLUFS: -17.8
+motion: median 8.67, longest dead run 0s -> ok
+errors: 0
+failed requests: 0
+NOTE: software-GL fps in this container is not a prediction of real-device performance.
+outdir: /opt/data/cache/scratch/qa/20261203-035606-video
+=== docs/marketing/social/assets/videos/ramadan-quran-journal.mp4
+motion: median 7.67 (gate >= 2.5; Oddfellows reference 6.1), longest dead run 0s before the last 3 s (gate <= 2) -> ok
+/opt/data/cache/scratch/qa/20261203-035612-video/video-sheet.png
+--- studio-qa summary ---
+duration: 9.083333
+integratedLUFS: -17.8
+motion: median 7.67, longest dead run 0s -> ok
+errors: 0
+failed requests: 0
+NOTE: software-GL fps in this container is not a prediction of real-device performance.
+outdir: /opt/data/cache/scratch/qa/20261203-035612-video
+=== docs/marketing/social/assets/videos/squishy-dumplings.mp4
+motion: median 8.31 (gate >= 2.5; Oddfellows reference 6.1), longest dead run 0s before the last 3 s (gate <= 2) -> ok
+/opt/data/cache/scratch/qa/20261203-035617-video/video-sheet.png
+--- studio-qa summary ---
+duration: 9.083333
+integratedLUFS: -17.8
+motion: median 8.31, longest dead run 0s -> ok
+errors: 0
+failed requests: 0
+NOTE: software-GL fps in this container is not a prediction of real-device performance.
+outdir: /opt/data/cache/scratch/qa/20261203-035617-video

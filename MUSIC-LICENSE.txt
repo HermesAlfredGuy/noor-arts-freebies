@@ -1,0 +1,6 @@
+Playful
+Artist: Twelvety9
+Licence: CC0 1.0 Universal
+Source: https://freemusicarchive.org/music/twelvety9/to-the-stars/playful/
+House manifest: /opt/data/assets/music/manifest.json
+Use: background music in the four flip-through MP4s; trimmed and faded.
