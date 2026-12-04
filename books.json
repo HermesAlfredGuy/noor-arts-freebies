@@ -12,7 +12,16 @@
       21,
       39
     ],
-    "printable_page": 7,
+    "printable_page": 45,
+    "reels_hook": "45 big, easy animal pages \u2014 real pages from the book",
+    "reels_tags": [
+      "#coloringbook",
+      "#coloringpages",
+      "#kidsactivity",
+      "#preschoollearning",
+      "#printable",
+      "#noorartsstudio"
+    ],
     "wash": "#DCEBE2",
     "accent": "#1F5C4A",
     "amazon": "https://www.amazon.com/dp/B0HTBQXQYT",
@@ -20,7 +29,9 @@
     "interior_sha256": "85dbb72bc56c8fbf71fa9f79060b2a96938f25b15661a2c41410de1811486c6c",
     "pin": "assets/pins/cute-animals.png",
     "printable": "assets/printables/cute-animals.pdf",
-    "video": "assets/videos/cute-animals.mp4"
+    "video": "assets/videos/cute-animals.mp4",
+    "reels_caption": "45 big, easy animal pages \u2014 real pages from the book.\n\n45 cute animal pictures \u00b7 ages 4\u20138. Real pages from the published book \u2014 not a mock-up.\nOne free printable page: https://hermesalfredguy.github.io/noor-arts-freebies/assets/printables/cute-animals.pdf\nFull book on Amazon: https://www.amazon.com/dp/B0HTBQXQYT\n\n#coloringbook #coloringpages #kidsactivity #preschoollearning #printable #noorartsstudio #shorts",
+    "site": "https://hermesalfredguy.github.io/noor-arts-freebies"
   },
   {
     "id": "merry-christmas",
@@ -35,7 +46,16 @@
       25,
       49
     ],
-    "printable_page": 7,
+    "printable_page": 45,
+    "reels_hook": "32 festive pages for little hands \u2014 snowmen, reindeer, a tiny elf",
+    "reels_tags": [
+      "#coloringbook",
+      "#christmascoloring",
+      "#kidsactivity",
+      "#printable",
+      "#christmasgifts",
+      "#noorartsstudio"
+    ],
     "wash": "#F8DFD2",
     "accent": "#E2653F",
     "amazon": "https://www.amazon.com/dp/B0HT7XLY14",
@@ -43,7 +63,9 @@
     "interior_sha256": "5e3e14845f65c91b0379ab966972ad1d498cc26b352e9998406f709770bd04a4",
     "pin": "assets/pins/merry-christmas.png",
     "printable": "assets/printables/merry-christmas.pdf",
-    "video": "assets/videos/merry-christmas.mp4"
+    "video": "assets/videos/merry-christmas.mp4",
+    "reels_caption": "32 festive pages for little hands \u2014 snowmen, reindeer, a tiny elf.\n\n32 festive pictures \u00b7 ages 4\u20138. Real pages from the published book \u2014 not a mock-up.\nOne free printable page: https://hermesalfredguy.github.io/noor-arts-freebies/assets/printables/merry-christmas.pdf\nFull book on Amazon: https://www.amazon.com/dp/B0HT7XLY14\n\n#coloringbook #christmascoloring #kidsactivity #printable #christmasgifts #noorartsstudio #shorts",
+    "site": "https://hermesalfredguy.github.io/noor-arts-freebies"
   },
   {
     "id": "squishy-dumplings",
@@ -58,7 +80,16 @@
       25,
       51
     ],
-    "printable_page": 7,
+    "printable_page": 45,
+    "reels_hook": "34 squishy dumpling pages \u2014 the kawaii trend your kids will ask for",
+    "reels_tags": [
+      "#coloringbook",
+      "#kawaii",
+      "#kidsactivity",
+      "#asianamerican",
+      "#printable",
+      "#noorartsstudio"
+    ],
     "wash": "#F8DFD2",
     "accent": "#E2653F",
     "amazon": "https://www.amazon.com/dp/B0HT7W2N4N",
@@ -66,7 +97,9 @@
     "interior_sha256": "4f8868cdb17909d02cf027dcd3f5e72662a17599cc2a49bc173051c6b0489c5e",
     "pin": "assets/pins/squishy-dumplings.png",
     "printable": "assets/printables/squishy-dumplings.pdf",
-    "video": "assets/videos/squishy-dumplings.mp4"
+    "video": "assets/videos/squishy-dumplings.mp4",
+    "reels_caption": "34 squishy dumpling pages \u2014 the kawaii trend your kids will ask for.\n\n34 squishy dumpling pictures \u00b7 ages 4\u20138. Real pages from the published book \u2014 not a mock-up.\nOne free printable page: https://hermesalfredguy.github.io/noor-arts-freebies/assets/printables/squishy-dumplings.pdf\nFull book on Amazon: https://www.amazon.com/dp/B0HT7W2N4N\n\n#coloringbook #kawaii #kidsactivity #asianamerican #printable #noorartsstudio #shorts",
+    "site": "https://hermesalfredguy.github.io/noor-arts-freebies"
   },
   {
     "id": "ramadan-quran-journal",
@@ -81,14 +114,26 @@
       8,
       11
     ],
-    "printable_page": 11,
+    "printable_page": 20,
+    "reels_hook": "A 30-day Ramadan journal for kids \u2014 daily tracker and routine pages",
+    "reels_tags": [
+      "#ramadan",
+      "#ramadanforkids",
+      "#islamicbooks",
+      "#coloringbook",
+      "#printable",
+      "#noorartsstudio"
+    ],
     "wash": "#DCEBE2",
     "accent": "#20305A",
+    "pin_subtitle": "3 real pages from inside the journal",
     "amazon": "https://www.amazon.com/dp/B0HT52HPBS",
     "interior_pages": 36,
     "interior_sha256": "db0f348a8c408144078ec6cb883950b632c15d1dbfe452489aaefb85b2b83831",
     "pin": "assets/pins/ramadan-quran-journal.png",
     "printable": "assets/printables/ramadan-quran-journal.pdf",
-    "video": "assets/videos/ramadan-quran-journal.mp4"
+    "video": "assets/videos/ramadan-quran-journal.mp4",
+    "reels_caption": "A 30-day Ramadan journal for kids \u2014 daily tracker and routine pages.\n\n30-day Ramadan tracker \u00b7 ages 6\u201310. Real pages from the published book \u2014 not a mock-up.\nOne free printable page: https://hermesalfredguy.github.io/noor-arts-freebies/assets/printables/ramadan-quran-journal.pdf\nFull book on Amazon: https://www.amazon.com/dp/B0HT52HPBS\n\n#ramadan #ramadanforkids #islamicbooks #coloringbook #printable #noorartsstudio #shorts",
+    "site": "https://hermesalfredguy.github.io/noor-arts-freebies"
   }
 ]
